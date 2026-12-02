@@ -1,7 +1,7 @@
 { ... }:
 {
   # Formatter configuration
-  projectRootFile = "../flake.nix"; # marks the root of the repo
+  projectRootFile = "flake.nix"; # marks the root of the repo
 
   programs = {
     nixfmt.enable = true;
